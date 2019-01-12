@@ -28,7 +28,7 @@
 #### (기타선택지 caffe, pytorch c++, cudnn)
 
 
-## 2. Inference engine
+## 2. Inference engine (Evaluation용 런타임 라이브러리)
 
 ### TensorRT
 - Caffe, Onnx, Uff 포멧 모델 지원
